@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <titled>ورود/ ثبت نام</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="auth-container">
+
+  <!-- تب انتخاب -->
+        <div class="tabs">
+            <button class="tab active" id="login-tab">ورود</button>
+            <button class="tab" id="register-tab">ثبت نام</button>
+        </div>
+
+  <!-- فرم ورود -->
+    <form id="login-form" class="form active">
+        <h2>ورود</h2>
+        <label>ایمیل
+            <input type="email" placeholder="ایمیل" required>
+        </label>
+        <label>رمز عبور
+            <input type="password" placeholder="رمز عبور" required>
+        </label>
+        <button type="submit" class="btn">ورود</button>
+    </form>
+
+  <!-- فرم ثبت نام -->
+    <form id="register-form" class="form">
+        <h2>ثبت نام</h2>
+        <label>نام کاربری
+            <input type="text" placeholder="نام کاربری" required>
+        </label>
+        <label>ایمیل
+            <input type="email" placeholder="ایمیل" required>
+        </label>
+        <label>رمز عبور
+            <input type="password" placeholder="رمز عبور" required>
+        </label>
+        <button type="submit" class="btn">ثبت نام</button>
+    </form>
+
+    </div>
+    <script src="js/scripts.js"></script>
+</body>
+</html>
